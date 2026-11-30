@@ -2,7 +2,7 @@
 
 The single source of truth for every chat and Claude Code session working on Paheli. Read it before starting. Update it before finishing. If something here is wrong or out of date, fix it here rather than working around it.
 
-Last updated: 25 Nov 2026, by the web Claude Code session (Midi and Mega week 3; references bank; grid filler in the repo).
+Last updated: 30 Nov 2026, by the weekly puzzle task (Midi and Mega week 4, 9 to 15 Dec).
 
 ## Where everything lives
 
@@ -38,7 +38,8 @@ Shared contracts (the puzzle feed format, `puzzles/manifest.json`, saved-data ke
 - Web app v1.9.0 (levels, arvind13496/paheli-mini#18, merged 14 Nov): daily 5x5 Mini, plus Midi (7x7) and Mega (9x9) behind a landing screen with per-level numbering, streaks, archive and stamps. Before that, v1.8.0 (7x7 and 9x9 grids can be drawn): daily 5x5 Mini at 00:00 IST, archive of every past Mini with a monthly stamp card (14 Nov), Aasaan clue button (back since 13 Nov), autocheck and check/reveal, streaks on the device, WhatsApp and copy share, report-a-clue, Umami events.
 - Midi and Mega: first week, 18 to 24 Nov, published (arvind13496/paheli-mini#19, merged 14 Nov). Mega has 8 cryptic clues a day.
 - Mini puzzles published through 2 Dec (batches b001 to b005). b005 went in late, on 25 Nov: the nightly check failed 22 to 25 Nov. Next Mini batch (b006, 3 to 9 Dec) must merge by 29 Nov.
-- Midi and Mega published through 8 Dec once week 3 merges (this PR). Week 4 (9 to 15 Dec) must merge by 5 Dec.
+- Midi and Mega published through 15 Dec once week 4 merges (the weekly puzzles PR of 30 Nov). Week 5 (16 to 22 Dec) must merge by 12 Dec.
+- Mini 3 to 9 Dec is in arvind13496/paheli-mini#26 (open, was due 29 Nov). The next Mini batch (10 to 16 Dec) must merge by 6 Dec.
 - iOS app: runs on Arvind's iPhone only (free signing, reinstall every 7 days). Matches web v1.9.0: the Aasaan clue (paheli-ios `822d728`), the archive and stamp card (arvind13496/paheli-ios#2), and Midi and Mega with the landing (arvind13496/paheli-ios#3), all on paheli-ios `main`. Uses the web fonts (Young Serif, Libre Franklin, Source Serif 4) since arvind13496/paheli-ios#4. Play screen redesigned in Figma and ported (arvind13496/paheli-ios#5, #6): header with the timer centred and pause plus a "more" menu (check, reveal, clear, archive); the grid is pinned and fixed at the column width (361pt on iPhone 16), the same for every clue and on archive days; the clue bar is always two lines tall. The easier-clue button reads "Clue" on iOS (web still says "Aasaan clue"); the tag after use and the toast still say "Aasaan clue". Puzzle files are fetched fresh on each launch with an on-device copy for offline. 26 unit tests pass on the iPhone 16.
 
 ## In flight
@@ -46,10 +47,11 @@ Shared contracts (the puzzle feed format, `puzzles/manifest.json`, saved-data ke
 | Work | Owner | Where | State |
 |---|---|---|---|
 | Player flow with levels | Web session | Figma file above | Landing screen, level cards, result with "Up next" and reminder: proposals, not built |
+| Midi and Mega week 4 (9 to 15 Dec) | Weekly puzzle task | Weekly puzzles PR of 30 Nov | Open; Arvind merges by 5 Dec |
 
 ## Next up (in order)
 
-1. Mini b006 (3 to 9 Dec) by 29 Nov. Then the weekly scheduled task that writes all three levels and opens the puzzle PR, so a batch can't be missed again.
+1. Merge arvind13496/paheli-mini#26 (Mini 3 to 9 Dec, overdue) and the 30 Nov weekly PR (Midi and Mega 9 to 15 Dec). The weekly scheduled task writes each level's next week every Sunday.
 2. Reconcile the two reminder plans (see "Needs a decision"), then build the opt-in nudge and return tracking (plan step 1b).
 3. Weekly batches per level after week 2, each at least 7 days ahead.
 4. iOS ports each new web feature after it merges (iOS is at web v1.9.0).
