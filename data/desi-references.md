@@ -18,7 +18,7 @@ Every batch session reads this before writing clues, uses a few entries each wee
 - **RCB win the IPL again**: beat Gujarat Titans by 5 wickets in the Ahmedabad final, Kohli 75 not out; "Ee sala cup namdu" came true again. May/Jun 2026. Answer: NAMDU, KOHLI. Source: https://www.iplt20.com/news/4377/tata-ipl-2026-final-rcb-v-gt-match-report (confirms Kohli 75 not out). Added 2026-11-25. `verify` (exact date). Used 2026-12-08 (Mini).
 - **WPL 2026**: RCB beat Delhi Capitals by 6 wickets in Vadodara, Smriti Mandhana 87 off 41; Delhi lost a fourth straight final. Feb 2026. Answer: SMRITI. Source: https://www.outlookindia.com/sports/cricket/royal-challengers-bengaluru-vs-delhi-capitals-wpl-2026-final-toss-update-playing-xis-rcb-vs-dc-match-report. Added 2026-11-25.
 - **Asian Games 2026, Aichi-Nagoya**: India 4th with 85 medals (21 gold); both hockey teams won gold. Sep to Oct 2026. Answer: NAGOYA. Source: https://www.businesstoday.in/sports/story/asian-games-2026-india-end-historic-campaign-with-85-medals-including-21-gold-559326-2026-10-03. Added 2026-11-25.
-- **Gukesh vs Sindarov**: Gukesh defends his world chess title against Uzbekistan's Javokhir Sindarov in Geneva, 24 Nov to 12 Dec 2026. Answer: GUKESH, GENEVA. Source: https://en.chessbase.com/post/world-championship-2026-1. Added 2026-11-25. Game 1 was 24 Nov at the Fondation Martin Bodmer, Cologny, near Geneva. Ongoing: update after 12 Dec. Used 2026-12-13 (Midi).
+- **Gukesh vs Sindarov**: Gukesh defends his world chess title against Uzbekistan's Javokhir Sindarov in Geneva, 24 Nov to 12 Dec 2026. Answer: GUKESH. Source: https://en.chessbase.com/post/world-championship-2026-1. Added 2026-11-25. Game 1 was 24 Nov at the Fondation Martin Bodmer, Cologny, near Geneva. Ongoing: update after 12 Dec. Used 2026-12-13 (Midi).
 
 ### Film, TV and OTT
 - **Jailer 2**: Rajinikanth's sequel, the first Tamil film past ₹800 crore worldwide (released 15 Oct). Oct 2026. Answer: JAILER, RAJINI. Source: https://www.khaleejtimes.com/entertainment/jailer-2-first-tamil-film-to-collect-rs-8-billion-global-box-office. Added 2026-11-25.
@@ -38,7 +38,7 @@ Every batch session reads this before writing clues, uses a few entries each wee
 ### Ads and brands
 - **Zomato wishes Swiggy**: an unnamed, Swiggy-orange print ad in the Times of India saying "thank you for pushing us to be better". Aug 2026. Answer: SWIGGY, ORANGE. Source: https://www.manifest-media.in/advertising/060826/zomato-wishes-swiggy-a-happy-birthday-with-a-minimalist-times-of-india.html. Added 2026-11-25. Used 2026-12-09 (Midi).
 - **Zomato vs Blinkit sibling ads**: Rakhi-themed print squabble between the two apps, ending with "can y'all get a life". Aug 2026. Answer: BLINKIT, RAKHI. Source: https://www.businesstoday.in/latest/corporate/story/zomato-and-blinkits-hilarious-sibling-style-ad-war-asks-why-cook-when-you-can-order-551975-2026-08-28. Added 2026-11-25.
-- **Boldfit, Samay Raina and Suhani Shah**: the magician asks him to be her "workout partner" and he thinks it's a date. Jan 2026. Shah's line is "Will you be my gym buddy?". Answer: SUHANI, GYM. Source: https://manifest-media.in/advertising/050126/boldfit-uses-suhani-shahs-magic-and-samay-rainas-misread-to-sell.html. Added 2026-11-25. One source only. Used 2026-12-12 (Mega).
+- **Boldfit, Samay Raina and Suhani Shah**: the magician asks him to be her "workout partner" and he thinks it's a date. Jan 2026. Shah's line is "Will you be my gym buddy?". Answer: SUHANI. Source: https://manifest-media.in/advertising/050126/boldfit-uses-suhani-shahs-magic-and-samay-rainas-misread-to-sell.html. Added 2026-11-25. One source only. Used 2026-12-12 (Mega).
 - **Flipkart Minutes "RelationShop"**: Valentine's gifts sorted by dating stage (situationship, soft launch, moving on). Feb 2026. Answer: MINUTES. Source: https://bwretailworld.com/sector/e-commerce-marketplaces/flipkart-minutes-unveils-relationshop-for-gen-z-love. Added 2026-11-25.
 - **Swiggy "Scan a Heart"**: Valentine's week AI feature where scanning a heart-shaped object unlocked discounts. Feb 2026. Answer: HEART. Source: https://www.afaqs.com/news/advertising/brands-release-new-love-stories-for-valentines-day-2026-campaigns-11101344. Added 2026-11-25.
 - **McDonald's Buddy Meal**: Sara Arjun recreates her 2011 park-bench McDonald's ad as the new ambassador. Mar 2026. Answer: BUDDY. Source: https://manifest-media.in/video/campaigns/100326/mcdonalds-reunites-with-sara-arjun-on-the-same-park-bench-for-a-new.html. Added 2026-11-25. Tagline spelling varies.
@@ -126,7 +126,7 @@ Every batch session reads this before writing clues, uses a few entries each wee
 
 ### Everyday India
 - **Orkut, Nokia Snake, STD/PCO booths, Walkman, Nataraj pencils**. Orkut used 2026-12-14 (Midi); Natraj used 2026-12-12 (Midi).
-- **Funskool**: the Madras-born toy brand of 90s childhoods. Answer: FUN. Source: https://en.wikipedia.org/wiki/Funskool. Added 2026-11-26.
+- **Funskool**: the Madras-born toy brand of 90s childhoods. Answer: FUN. Source: https://en.wikipedia.org/wiki/Funskool. Added 2026-11-26. Used 2026-12-12 (Mega).
 - **Channapatna toys**: lacquered wooden toys from Karnataka's "toy town", with a GI tag. Source: https://en.wikipedia.org/wiki/Channapatna_toys. Added 2026-11-26. Used 2026-12-08 (Mini).
 
 ## Needs Arvind's call
