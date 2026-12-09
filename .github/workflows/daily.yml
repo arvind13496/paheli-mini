@@ -3,6 +3,9 @@ on:
   schedule:
     - cron: "40 18 * * *" # 00:10 IST
   workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
 jobs:
   buffer:
     runs-on: ubuntu-latest
@@ -12,4 +15,13 @@ jobs:
         with:
           node-version: 22
       - name: Today's puzzle exists and at least 3 future days are published
-        run: node tools/check.mjs puzzles/ --buffer 3
+        run: node tools/check.mjs puzzles/ --buffer 3 --warn 7 --warnings-file "$RUNNER_TEMP/low.txt"
+      # Fewer than 7 future days in any level opens (or comments on) an issue assigned to the
+      # repo owner, so GitHub emails a heads-up days before the 3-day check above fails.
+      # Back to 7 or more closes it.
+      - name: Open or close the "puzzles running low" issue
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OWNER: ${{ github.repository_owner }}
+        run: bash tools/low-buffer-issue.sh "$RUNNER_TEMP/low.txt"

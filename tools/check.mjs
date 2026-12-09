@@ -1,6 +1,8 @@
 #!/usr/bin/env node
 // Paheli checker. Batch mode: node tools/check.mjs batches/<id>.json
-// Published mode: node tools/check.mjs puzzles/ [--buffer 3] [--used]
+// Published mode: node tools/check.mjs puzzles/ [--buffer 3] [--warn 7 [--warnings-file low.txt]] [--used]
+// --warn N prints a warning (not an error) for each level with fewer than N future days;
+// --warnings-file writes those warnings there, one per line (an empty file when there are none).
 // Feed layout: Mini lives at puzzles/<date>.json with manifest { launch, dates }. Midi and Mega live at
 // puzzles/<level>/<date>.json with manifest.levels.<level> = { launch, dates }.
 import fs from "node:fs";
@@ -171,9 +173,10 @@ export function checkBatch(records, published, today, misspellings = loadMisspel
 }
 
 /** Published mode. */
-export function checkPublished(dir, { today = todayIST(), buffer = 0 } = {}) {
+export function checkPublished(dir, { today = todayIST(), buffer = 0, warn = 0 } = {}) {
   const { manifest, entries, errors } = loadPublished(dir);
-  if (!manifest) return { errors };
+  const warnings = [];
+  if (!manifest) return { errors, warnings };
   for (const k of Object.keys(manifest.levels || {})) if (!EXTRA_LEVELS.includes(k)) errors.push(`manifest has an unknown level "${k}"`);
   // Every level is checked on its own, so one level running short never hides another's problems.
   for (const level of ["mini", ...EXTRA_LEVELS]) {
@@ -186,6 +189,11 @@ export function checkPublished(dir, { today = todayIST(), buffer = 0 } = {}) {
     // A level taken out of the manifest (paused) may keep its files.
     if (listed) for (const d of fileDates) if (!mSet.has(d)) errors.push(`${dirName}/${d}.json is not in the manifest`);
     if (dates.length && launch !== [...dates].sort()[0]) errors.push(`${pre}manifest launch (${launch}) is not the earliest date`);
+    if ((buffer || warn) && listed) {
+      const future = dates.filter((d) => d > today).length;
+      const last = [...dates].sort().pop();
+      if (warn && future < warn) warnings.push(`${pre}Only ${future} future day(s) published (through ${last || "none"}), under ${warn}: merge the next batch soon`);
+    }
     if (buffer && listed) {
       const future = dates.filter((d) => d > today).length;
       if (launch && today >= launch && !mSet.has(today)) errors.push(`${pre}No puzzle published for today (${today})`);
@@ -200,7 +208,7 @@ export function checkPublished(dir, { today = todayIST(), buffer = 0 } = {}) {
     checked.push({ date: e.date, level: e.level, answers: r.answers });
   }
   for (const c of checked) repeatErrors(c, checked).forEach((x) => errors.push(`${label(c)}: ${x}`));
-  return { errors };
+  return { errors, warnings };
 }
 
 /** Answers used within the repeat window either side of today. */
@@ -214,9 +222,14 @@ export function usedAnswers(dir, today = todayIST()) {
 
 function main(argv) {
   const args = argv.slice(2);
-  const target = args.find((a) => !a.startsWith("--")) || path.join(ROOT, "puzzles");
+  const valued = new Set(["--buffer", "--warn", "--warnings-file"]);
+  const target = args.find((a, i) => !a.startsWith("--") && !valued.has(args[i - 1])) || path.join(ROOT, "puzzles");
   const bi = args.indexOf("--buffer");
   const buffer = bi >= 0 ? Number(args[bi + 1]) : 0;
+  const wi = args.indexOf("--warn");
+  const warn = wi >= 0 ? Number(args[wi + 1]) : 0;
+  const fi = args.indexOf("--warnings-file");
+  const warningsFile = fi >= 0 ? args[fi + 1] : null;
   const today = todayIST();
   const puzzlesDir = path.join(ROOT, "puzzles");
 
@@ -239,7 +252,9 @@ function main(argv) {
     return errors.length ? 1 : 0;
   }
 
-  const { errors } = checkPublished(target, { today, buffer });
+  const { errors, warnings } = checkPublished(target, { today, buffer, warn });
+  warnings.forEach((w) => console.log(`warning ${w}`));
+  if (warningsFile) fs.writeFileSync(warningsFile, warnings.map((w) => w + "\n").join(""));
   errors.forEach((e) => console.error(`error ${e}`));
   console.log(errors.length ? `\n${errors.length} error(s).` : "Published puzzles OK.");
   return errors.length ? 1 : 0;
