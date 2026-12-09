@@ -50,7 +50,7 @@ Every batch session reads this before writing clues, uses a few entries each wee
 - **"Malik, thoda galti ho gayi"**: creator Manish Patel's apology clip, used for every office or home blunder. Late 2025. Answer: GALTI. Source: https://theprint.in/feature/6-7-waah-shampy-waah-memes-2025/2815262. Added 2026-11-25.
 
 ### Everyday India
-- **Vande Bharat Sleeper**: India's first sleeper Vande Bharat, Howrah to Kamakhya, from 22 to 23 Jan 2026. Answer: SLEEPER. Source: https://www.business-standard.com/india-news/india-first-vande-bharat-sleeper-train-launch-kamakhya-howrah-fare-route-126012200481_1.html. Added 2026-11-25. Clue the train, not the flag-off.
+- **Vande Bharat Sleeper**: India's first sleeper Vande Bharat, Kamakhya to Howrah from 22 Jan 2026 (Howrah to Kamakhya from 23 Jan). Answer: SLEEPER. Source: https://www.business-standard.com/india-news/india-first-vande-bharat-sleeper-train-launch-kamakhya-howrah-fare-route-126012200481_1.html Added 2026-11-25. Clue the train, not the flag-off. Used 2026-12-17 (Mini).
 - **UPI record**: 25.47 billion transactions worth ₹31.53 lakh crore in one month. Oct 2026. Answer: UPI. Source: https://www.freepressjournal.in/business/upi-transactions-hit-2547-billion-in-october-value-soars-to-3153-lakh-crore. Added 2026-11-25. Used 2026-12-13 (Mini).
 - **NVS-03 launch**: GSLV-F18 restored NavIC to four working satellites, 30 Oct 2026. Answer: NAVIC. Source: https://newsonair.gov.in/isro-launches-nvs-03-satellite-strengthening-indias-indigenous-navigation-capabilities/. Added 2026-11-25. Used 2026-12-12 (Mini).
 - **10-minute delivery**: Blinkit, Zepto and Instamart quick commerce. Answer: ZEPTO. Added 2026-11-25. Used 2026-12-18 (Midi).
@@ -122,7 +122,7 @@ Every batch session reads this before writing clues, uses a few entries each wee
 - **Shaktimaan, CID, KBC, Chitrahaar, Malgudi Days, Tinkle's Suppandi**. KBC used 2026-12-16 (Midi); Tinkle used 2026-12-17 (Midi); CID used 2026-12-20 (Mega).
 
 ### Sport
-- **Mary Kom**: six world amateur titles. Source: https://en.wikipedia.org/wiki/Mary_Kom. Used 2026-11-27 (Mini).
+- **Mary Kom**: six world amateur titles. Source: https://en.wikipedia.org/wiki/Mary_Kom. Used 2026-11-27 (Mini), 2026-12-25 (Mega).
 - **Sehwag**: two Test triple centuries (309, 319). Source: https://en.wikipedia.org/wiki/Virender_Sehwag. Used 2026-11-26 (Mini).
 - **Dhoni's six to win the 2011 World Cup final**. Source: https://en.wikipedia.org/wiki/2011_Cricket_World_Cup_final.
 
@@ -133,6 +133,15 @@ Every batch session reads this before writing clues, uses a few entries each wee
 
 - **Mahindra Thar** (from 2010): the off-roader named after the Thar Desert. Source: https://en.wikipedia.org/wiki/Mahindra_Thar. Answer: THAR. Added 2026-12-06. Used 2026-12-16 (Mini).
 - **Shakuntala Devi, the "Human Computer"**: mental calculator in the 1982 Guinness book. Source: https://en.wikipedia.org/wiki/Shakuntala_Devi. Answer: HUMAN. Added 2026-12-06. Used 2026-12-22 (Midi).
+- **Barfi!** (2012): Anurag Basu's film with Ranbir Kapoor as a deaf-mute Darjeeling charmer. Source: https://en.wikipedia.org/wiki/Barfi!. Answer: BARFI. Added 2026-12-09. Used 2026-12-23 (Midi).
+- **Gully Boy** (2019): Zoya Akhtar's film, Ranveer Singh as a Dharavi rapper. Source: https://en.wikipedia.org/wiki/Gully_Boy. Answer: BOY. Added 2026-12-09. Used 2026-12-23 (Mini).
+- **Kabhi Khushi Kabhie Gham** (2001): "You Are My Soniya" with Hrithik and Kareena. Source: https://www.republicworld.com/entertainment/bollywood/kareena-kapoor-shares-k3gs-youre-my-soniya-hookstep-as-movie-completes-20-years. Answer: YOU. Added 2026-12-09. Used 2026-12-23 (Mini).
+- **Guide** (1965): Dev Anand as Raju, from R. K. Narayan's *The Guide*. Source: https://en.wikipedia.org/wiki/Guide_(film). Answer: GUIDE. Added 2026-12-09. Used 2026-12-26 (Mega).
+- **Dream Girl** (2019): Ayushmann Khurrana comedy. Source: https://en.wikipedia.org/wiki/Dream_Girl_(2019_film). Answer: DREAM. Added 2026-12-09. Used 2026-12-28 (Mega).
+- **2 States** (2009 novel, 2014 film): Chetan Bhagat's Punjabi-Tamil love story. Source: https://en.wikipedia.org/wiki/2_States:_The_Story_of_My_Marriage. Answer: TWO. Added 2026-12-09. Used 2026-12-26 (Midi).
+- **"What an Idea, Sirji!"**: Idea Cellular's Abhishek Bachchan ads; Idea merged with Vodafone in 2018. Source: https://en.wikipedia.org/wiki/Vodafone_Idea. Answer: IDEA. Added 2026-12-09. Used 2026-12-27 (Midi).
+- **Super Mario on "9999-in-1" cartridges**: 90s video-game nostalgia. Answer: MARIO. Added 2026-12-09. Used 2026-12-18 (Mini).
+- **Tata Nano** (2008): the ₹1 lakh car. Source: https://en.wikipedia.org/wiki/Tata_Nano. Answer: CAR. Added 2026-12-09. Used 2026-12-29 (Mega).
 
 ## Needs Arvind's call
 

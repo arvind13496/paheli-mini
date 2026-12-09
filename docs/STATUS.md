@@ -2,7 +2,7 @@
 
 The single source of truth for every chat and Claude Code session working on Paheli. Read it before starting. Update it before finishing. If something here is wrong or out of date, fix it here rather than working around it.
 
-Last updated: 9 Dec 2026, by a web Claude Code session (merged batch b007, arvind13496/paheli-mini#29, on Arvind's request).
+Last updated: 9 Dec 2026, by a web Claude Code session (batch b008: Mini 17 to 23 Dec, Midi and Mega 23 to 29 Dec, in one pull request; records the auto-merge decision).
 
 ## Where everything lives
 
@@ -37,8 +37,8 @@ Shared contracts (the puzzle feed format, `puzzles/manifest.json`, saved-data ke
 
 - Web app v1.9.0 (levels, arvind13496/paheli-mini#18, merged 14 Nov): daily 5x5 Mini, plus Midi (7x7) and Mega (9x9) behind a landing screen with per-level numbering, streaks, archive and stamps. Before that, v1.8.0 (7x7 and 9x9 grids can be drawn): daily 5x5 Mini at 00:00 IST, archive of every past Mini with a monthly stamp card (14 Nov), Aasaan clue button (back since 13 Nov), autocheck and check/reveal, streaks on the device, WhatsApp and copy share, report-a-clue, Umami events.
 - Midi and Mega: first week, 18 to 24 Nov, published (arvind13496/paheli-mini#19, merged 14 Nov). Mega has 8 cryptic clues a day.
-- Mini puzzles published through 16 Dec (batches b001 to b007). Every batch since b005 has gone in late: b005 on 25 Nov (nightly check failed 22 to 25 Nov), b006 (arvind13496/paheli-mini#26) on 3 Dec (check failed 30 Nov to 2 Dec; 3 Dec had no puzzle until then), b007 (arvind13496/paheli-mini#29, opened 6 Dec) on 9 Dec, the last day before 10 Dec would have had no Mini (check failed 7 to 9 Dec). The next Mini batch (17 to 23 Dec) must merge by 13 Dec.
-- Midi and Mega published through 22 Dec (week 3 in arvind13496/paheli-mini#25, week 4 in #27, merged 3 Dec; week 5 in b007, #29, merged 9 Dec). Week 6 (23 to 29 Dec) must merge by 19 Dec.
+- Mini puzzles published through 23 Dec (batches b001 to b008; b008 built and merged on 9 Dec, ahead of its 13 Dec deadline). Every batch since b005 has gone in late: b005 on 25 Nov (nightly check failed 22 to 25 Nov), b006 (arvind13496/paheli-mini#26) on 3 Dec (check failed 30 Nov to 2 Dec; 3 Dec had no puzzle until then), b007 (arvind13496/paheli-mini#29, opened 6 Dec) on 9 Dec, the last day before 10 Dec would have had no Mini (check failed 7 to 9 Dec). The next Mini batch (24 to 30 Dec) must merge by 20 Dec.
+- Midi and Mega published through 29 Dec (week 3 in arvind13496/paheli-mini#25, week 4 in #27, merged 3 Dec; week 5 in b007, #29, merged 9 Dec; week 6 in b008, merged 9 Dec). Week 7 (30 Dec to 5 Jan) must merge by 26 Dec.
 - iOS app: runs on Arvind's iPhone only (free signing, reinstall every 7 days). Matches web v1.9.0: the Aasaan clue (paheli-ios `822d728`), the archive and stamp card (arvind13496/paheli-ios#2), and Midi and Mega with the landing (arvind13496/paheli-ios#3), all on paheli-ios `main`. Uses the web fonts (Young Serif, Libre Franklin, Source Serif 4) since arvind13496/paheli-ios#4. Play screen redesigned in Figma and ported (arvind13496/paheli-ios#5, #6): header with the timer centred and pause plus a "more" menu (check, reveal, clear, archive); the grid is pinned and fixed at the column width (361pt on iPhone 16), the same for every clue and on archive days; the clue bar is always two lines tall. The easier-clue button reads "Clue" on iOS (web still says "Aasaan clue"); the tag after use and the toast still say "Aasaan clue". Puzzle files are fetched fresh on each launch with an on-device copy for offline. 26 unit tests pass on the iPhone 16.
 
 ## In flight
@@ -49,7 +49,7 @@ Shared contracts (the puzzle feed format, `puzzles/manifest.json`, saved-data ke
 
 ## Next up (in order)
 
-1. Merge the weekly puzzle PR each week (the task opens it on Sunday).
+1. Weekly puzzle PR each week (the task opens it on Sunday). A Claude session merges it once its checks pass (see 9 Dec).
 2. Reconcile the two reminder plans (see "Needs a decision"), then build the opt-in nudge and return tracking (plan step 1b).
 3. Weekly batches per level after week 2, each at least 7 days ahead.
 4. iOS ports each new web feature after it merges (iOS is at web v1.9.0).
@@ -76,7 +76,8 @@ The iOS `PlayerStore` mirrors these names and JSON shapes.
 
 ## Decisions (newest first)
 
-- 26 Nov: Weekly puzzle batches are automated. The scheduled task 'paheli-weekly-batch' (Claude Desktop, Sundays 10:00 IST, Auto mode) writes the next 7 days for Mini, Midi and Mega; runs the checker, GK source check, blind solve and the Indian crossword editor review; updates data/desi-references.md; and opens one PR for Arvind to merge. It never merges. The task prompt lives at ~/.claude/scheduled-tasks/paheli-weekly-batch/SKILL.md.
+- 9 Dec: Auto-merge the weekly puzzle batch PR once its checks pass; don't wait for Arvind (Arvind, in the project thread). This replaces "It never merges" in the 26 Nov entry. The scheduled task's own prompt on Arvind's Mac (`~/.claude/scheduled-tasks/paheli-weekly-batch/SKILL.md`) still says never merge until it's edited there. First used on b008.
+- 26 Nov: Weekly puzzle batches are automated. The scheduled task 'paheli-weekly-batch' (Claude Desktop, Sundays 10:00 IST, Auto mode) writes the next 7 days for Mini, Midi and Mega; runs the checker, GK source check, blind solve and the Indian crossword editor review; updates data/desi-references.md; and opens one PR for Arvind to merge. It never merged until 9 Dec (see above). The task prompt lives at ~/.claude/scheduled-tasks/paheli-weekly-batch/SKILL.md.
 - 25 Nov: `data/desi-references.md` is the references bank. Every batch reads it, uses a few entries, records `used` dates and adds new references. Arvind adds entries any time. It was first cross-checked with Grok and Google Antigravity (every item confirmed against major outlets). Items that touch the avoid list sit under "Needs Arvind's call" until he decides.
 - 25 Nov: The grid filler lives in the repo (`tools/fill/`, Python + wordfreq), because session scratchpads get cleared.
 - 25 Nov: Batches get a review by an "Indian newspaper crossword editor" agent (fairness, facts, freshness, desi tone, ready-to-use rewrites) on top of the checker, GK source check and blind test-solve. Asked for by Arvind; first used on b005.
@@ -98,7 +99,7 @@ The iOS `PlayerStore` mirrors these names and JSON shapes.
 
 ## Needs a decision (from Arvind)
 
-- Late batches: the nightly check only fails once fewer than 3 days remain, which has been too late three weeks running. Options: have the daily check warn (open an issue or fail) at 7 days instead of 3, and/or let a Claude session merge the weekly batch PR once its checks pass if it is still open by its deadline.
+- Late batches: auto-merge is decided (9 Dec). Still open: should the daily check also warn (open an issue or fail) at 7 days left instead of 3?
 - Reminders: the return hooks doc says web push (on iPhone only after "Add to Home Screen", plus a free sender service). The levels plan says start with a calendar reminder (no server) and add push later. Copy differs too: "Kal ka Mini ready hone par bataun?" / "Haan, batao" in the hooks doc, "Kal ki paheli ka reminder chahiye?" in the Figma flow. Pick one before building.
 - From the return hooks doc, not in any build plan yet: streak freeze, themed days with a tomorrow teaser, emoji-grid share text, shared links landing on the friend's puzzle, add to home screen after the 3rd solve. (The monthly stamp card is decided and built; see 14 Nov.) Which come before levels?
 - Combined "any level" streak on top of the per-level streaks? (v1.9.0 ships per-level only.)
