@@ -118,6 +118,15 @@ test("buffer check fails with only 2 future dates", () => {
   assert.ok(!res.errors.some((x) => /No puzzle published for today/.test(x)), "before launch, today may be missing");
 });
 
+test("warn flags a short buffer as a warning, not an error", () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "paheli-"));
+  publishTo(dir, [samples[1], samples[2]]);
+  const res = checkPublished(dir, { today: "2025-12-31", warn: 7 });
+  assert.ok(res.warnings.some((x) => /^Only 2 future day\(s\) published/.test(x)));
+  assert.ok(!res.errors.some((x) => /future day/.test(x)));
+  assert.deepEqual(checkPublished(dir, { today: "2025-12-31", warn: 2 }).warnings, []);
+});
+
 test("published puzzles need an easier clue only from EASY_FROM on", () => {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), "paheli-easy-"));
   const before = { ...clone(samples[1]), date: "2026-10-20" };
