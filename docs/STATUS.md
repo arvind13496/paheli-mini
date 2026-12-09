@@ -2,7 +2,7 @@
 
 The single source of truth for every chat and Claude Code session working on Paheli. Read it before starting. Update it before finishing. If something here is wrong or out of date, fix it here rather than working around it.
 
-Last updated: 9 Dec 2026, by a web Claude Code session (the daily check now warns at 7 days left).
+Last updated: 9 Dec 2026, by a web Claude Code session (the daily check now warns at 7 days left; Claude merges every pull request).
 
 ## Where everything lives
 
@@ -77,6 +77,7 @@ The iOS `PlayerStore` mirrors these names and JSON shapes.
 ## Decisions (newest first)
 
 - 9 Dec: The daily check warns when any level has fewer than 7 future days published, and still fails below 3 (Arvind, in the project thread). The warning is a GitHub issue, "Puzzles running low", opened by the daily workflow and assigned to Arvind, so GitHub emails him; it gets a comment each day it stays low and closes itself once every level is back to 7 or more. Free: Actions plus issues, no other service. Code: `--warn 7` in `tools/check.mjs`, `tools/low-buffer-issue.sh`.
+- 9 Dec: Claude merges every Paheli pull request (web and iOS) once its checks pass and it has no conflicts; don't wait for Arvind (Arvind, in the project thread). This widens the batch-only rule below.
 - 9 Dec: Auto-merge the weekly puzzle batch PR once its checks pass; don't wait for Arvind (Arvind, in the project thread). This replaces "It never merges" in the 26 Nov entry. The scheduled task's own prompt on Arvind's Mac (`~/.claude/scheduled-tasks/paheli-weekly-batch/SKILL.md`) still says never merge until it's edited there. First used on b008.
 - 26 Nov: Weekly puzzle batches are automated. The scheduled task 'paheli-weekly-batch' (Claude Desktop, Sundays 10:00 IST, Auto mode) writes the next 7 days for Mini, Midi and Mega; runs the checker, GK source check, blind solve and the Indian crossword editor review; updates data/desi-references.md; and opens one PR for Arvind to merge. It never merged until 9 Dec (see above). The task prompt lives at ~/.claude/scheduled-tasks/paheli-weekly-batch/SKILL.md.
 - 25 Nov: `data/desi-references.md` is the references bank. Every batch reads it, uses a few entries, records `used` dates and adds new references. Arvind adds entries any time. It was first cross-checked with Grok and Google Antigravity (every item confirmed against major outlets). Items that touch the avoid list sit under "Needs Arvind's call" until he decides.
