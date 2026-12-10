@@ -4,7 +4,7 @@ Claude reads this guide before writing every batch, and Arvind can refer to it d
 
 ## Audience and voice
 
-* Indian millennials first; Gen Z is welcome. Their parents play too.
+* Two audiences, equally: Indian millennials (born 1988 to 1996) and older Gen Z (born 1997 to 2003). Every puzzle has to work for both.
 * The voice is a witty friend, not a quiz master. Clues should make people smile or groan, and every answer should feel fair once revealed.
 * Write in English, with Hinglish where it's natural ("bas ek aur episode"). Answers use Roman letters only.
 
@@ -27,27 +27,43 @@ Reach for:
 * Cricket and sport: IPL, famous matches and moments, commentary lines.
 * Ads, brands and logos: Hutch's pug, Amul's girl, Fevicol, Cadbury's cricket-field dance.
 * Internet and memes: Orkut, Binod, "Rasode mein kaun tha", YouTube and creators, BGMI, UPI, reels.
-* Mix the eras: 90s and 2000s childhood alongside things from the 2020s.
+* Mix the eras half and half: see "Nostalgia and today: the 50/50 mix" below.
 
 Ease off:
 * Relatives as the punchline (uncle, aunty, Mummy, Dadi) and wedding or sangeet jokes. At most one family clue per puzzle, and never the uncle-at-the-shaadi joke.
 * Generic "desi household" observations with no specific reference behind them. A clue should point at a real show, film, ad, brand, song or meme whenever it can.
 
-## Who has to get it: the three-reader test
+## Who has to get it: both audiences
 
-Since 10 Dec 2026 every clue is written for three readers at once: a Gen Z solver (19 to 25, reels, BGMI, quick commerce), a millennial (30 to 40, 90s and 2000s TV, cricket, ads) and a parent's-generation solver (50s, newspapers, Doordarshan, Hindi film classics). They live in different cities and speak different first languages.
+Since 10 Dec 2026 every clue is written for two audiences at once (Arvind's decision):
 
-* **Main clue:** at least two of the three should be able to get it without crossings.
-* **Easier clue:** all three should get it. If the main clue leans on one generation (the Hutch pug, Snapchat, a 2026 ad), the easier clue must be plain and generation-free.
+* **Millennials, born 1988 to 1996:** grew up on Doordarshan and cable, Cartoon Network, Hutch and Airtel ads, Nokia, Orkut, the 2003 and 2011 World Cups, early IPL. Now in jobs, EMIs, office life.
+* **Older Gen Z, born 1997 to 2003:** grew up on Pogo, Tazos, Shaktimaan reruns and Chhota Bheem, then Instagram, reels, BGMI, quick commerce, OTT. Now in college or first jobs.
+
+They live all over India and speak different home languages, so the panel spreads them by city, region, home language and solver type (see `docs/playtest-panel.md`).
+
+* **Main clue:** solvable by both audiences. A nostalgic clue has to work for Gen Z, and a current clue has to work for millennials.
+* **Easier clue:** almost everyone in both audiences should get it. If the main clue leans on one era (the Hutch pug, Snapchat, a 2026 ad), the easier clue must be plain and era-free.
 * **Regional slang** (TAPRI, BINDAAS, ADDA): say where it's from, or give a plain definition alongside it.
-* **If only one group would get it, rewrite it.** A reference that only Gen Z or only a 55-year-old knows belongs in the `why` line, not the clue.
+* **If only one audience would get it, rewrite it.** A reference only one side knows belongs in the `why` line, not the clue.
+
+## Nostalgia and today: the 50/50 mix
+
+Every puzzle aims for an even mix of nostalgic and current clues. No lean days.
+
+* **Then:** the years both audiences grew up in. The shared sweet spot is about 2000 to 2012: Pogo, Cartoon Network, Hutch, Tazos, Nokia Snake, Orkut, early IPL. Pre-2000 references only when Gen Z knows them too, like Shaktimaan.
+* **Now:** roughly the last 12 months, from what both audiences share today: cricket, OTT, big releases, music, quick commerce, UPI, office life. Niche internet slang only if a 35-year-old would know it.
+* **Timeless:** riddles and plain definitions with no reference, like "Break with a crack, like a fresh papad". These don't count toward the mix. How many a puzzle may have is still open (the puzzle generation plan suggests at most 40%).
+* In each puzzle, then and now clues should be equal, one either way when the count is odd. A bridge clue that links both eras (Doordarshan to OTT, Hutch to Jio) counts on either side; one per puzzle is welcome.
+
+**Topical clues expire.** Every "now" clue has an expiry date: 90 days after the event by default, sooner for live events (a match or a contest that ends on a known day). Never queue a topical clue for a date after its expiry. Until the puzzle format gets an `expires` field, list each topical clue and its expiry in the batch PR.
 
 ## India first: no Western-only references
 
 The playtest's biggest misses were references that only work if you grew up on American TV: ELM through *A Nightmare on Elm Street*, TAR as "Jack, a sailor", "out of WHACK". Reach for the Indian hook first.
 
 * Bad: "Street of Freddy Krueger's nightmares" (ELM). Better: a plain "Broad-leaved shade tree", with the horror film moved to the `why` line.
-* A global reference is fine when India knows it too: Inside Out, Mario, One Direction, Twilight, Ctrl+Z, WhatsApp. Ask whether an Indian 40-year-old who doesn't watch Hollywood would know it.
+* A global reference is fine when India knows it too: Inside Out, Mario, One Direction, Twilight, Ctrl+Z, WhatsApp. Ask whether a millennial in Kochi and a Gen Z solver in Guwahati who don't watch Hollywood would both know it.
 * Crosswordese with no life in India (ESNE, OLIO, MESA "to a Spaniard") gets a plain definition at least. Better still, keep it out of the grid.
 
 ## Repeats: what daily players notice
@@ -66,7 +82,7 @@ From the 10 Dec playtest, with the rewrites that worked:
 | Pattern | Before | After |
 |---|---|---|
 | Borrowed line from another culture | ITS: "'___ not you, ___ me': the oldest breakup line" | "Belonging to it, like a phone and ___ charger" |
-| One-generation reference with no fallback | SNAP: "Insta's yellow, ghost-logo rival" | "Break with a crack, like a fresh papad" (Snapchat moves to the easier clue) |
+| One-era reference with no fallback | SNAP: "Insta's yellow, ghost-logo rival" | "Break with a crack, like a fresh papad" (Snapchat moves to the easier clue) |
 | Niche ad or artist | GYM: a 2026 Boldfit ad line | "Where leg day happens, and gets skipped" |
 | Wrong or loose fact | TREK: "Hampta Pass, for one" (it's a pass) | "What people go to Himachal's Hampta Pass for" |
 | Awkward image that needs re-reading | TEND: "...as Mumbai weather does to humidity" | "Look after, like a mali does his garden" |
@@ -76,7 +92,7 @@ Other signs of a weak clue: it is only a dictionary definition when a desi hook 
 
 ## Playtest each batch before it merges
 
-Every batch gets a blind playtest by a seven-person panel, on top of the checker, the GK source check and the editor review. `docs/playtest-panel.md` has the panel, the prompt and the report format. A clue that fewer than two of the three age groups solve without crossings gets rewritten before the batch merges.
+Every batch gets a blind playtest by a 12-person panel, six millennials and six older Gen Z, on top of the checker, the GK source check and the editor review. `docs/playtest-panel.md` has the panel, the pass rule, the prompt and the report format. A puzzle passes only if both audiences can solve it.
 
 ## Every clue needs three texts
 
