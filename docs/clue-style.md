@@ -53,7 +53,7 @@ Every puzzle aims for an even mix of nostalgic and current clues. No lean days.
 
 * **Then:** the years both audiences grew up in. The shared sweet spot is about 2000 to 2012: Pogo, Cartoon Network, Hutch, Tazos, Nokia Snake, Orkut, early IPL. Pre-2000 references only when Gen Z knows them too, like Shaktimaan.
 * **Now:** roughly the last 12 months, from what both audiences share today: cricket, OTT, big releases, music, quick commerce, UPI, office life. Niche internet slang only if a 35-year-old would know it.
-* **Timeless:** riddles and plain definitions with no reference, like "Break with a crack, like a fresh papad". These don't count toward the mix. How many a puzzle may have is still open (the puzzle generation plan suggests at most 40%).
+* **Timeless:** riddles and plain definitions with no reference, like "Break with a crack, like a fresh papad". Riddles count toward the mix (Arvind, 10 Dec 2026): a riddle counts toward the side its subject belongs to, so a riddle about a tiffin dabba from school days is nostalgic and one about UPI is current. A riddle tied to no era may fill either half. The checker has no era field yet, so the batch author tallies the mix by hand in the batch PR.
 * In each puzzle, then and now clues should be equal, one either way when the count is odd. A bridge clue that links both eras (Doordarshan to OTT, Hutch to Jio) counts on either side; one per puzzle is welcome.
 
 **Topical clues expire.** Every "now" clue has an expiry date: 90 days after the event by default, sooner for live events (a match or a contest that ends on a known day). Never queue a topical clue for a date after its expiry. Until the puzzle format gets an `expires` field, list each topical clue and its expiry in the batch PR.
@@ -92,12 +92,12 @@ Other signs of a weak clue: it is only a dictionary definition when a desi hook 
 
 ## Playtest each batch before it merges
 
-Every batch gets a blind playtest by a 12-person panel, six millennials and six older Gen Z, on top of the checker, the GK source check and the editor review. `docs/playtest-panel.md` has the panel, the pass rule, the prompt and the report format. A puzzle passes only if both audiences can solve it.
+Every batch gets a blind playtest by a 12-person panel, six millennials and six older Gen Z, on top of the checker, the GK source check and the editor review. `docs/playtest-panel.md` has the panel, the pass rule, the prompt and the report format. A puzzle passes only if both audiences can solve it, and a batch merges only once every puzzle passes.
 
 ## Every clue needs three texts
 
 * `clue`: the main clue.
-* `easy`: the easier clue, shown when the player taps "Aasaan clue". Make it plainer and more direct, but never the answer itself. Back since 13 Nov.
+* `easy`: the easier clue, shown when the player taps "Aasaan clue". Make it plainer and more direct, but never the answer itself. Back since 13 Nov. It must point to one word: if a synonym of the same length also fits (CARE for TEND, AVOID for EVADE, LARGE for GIANT), add a second hook, such as a common phrase with a blank, an opposite or a rhyme. A bare one-word synonym failed more panel clues than anything else in the first run (10 Dec).
 * `why`: one line shown after solving that explains the answer. This is where trivia lives, and it may use the answer.
 
 ## Hard rules (the checker enforces these)

@@ -1,6 +1,6 @@
 # Playtest panel
 
-Every batch is solved blind by this panel before it merges, on top of `node tools/check.mjs`, the GK source check and the Indian crossword editor review. It catches what the checker can't: clues one audience doesn't get, Western-only references, loose facts and jokes that land badly.
+Every batch is solved blind by this panel, and merges only once it passes, on top of `node tools/check.mjs`, the GK source check and the Indian crossword editor review. It catches what the checker can't: clues one audience doesn't get, Western-only references, loose facts and jokes that land badly.
 
 The panel matches Paheli's two audiences (Arvind's decision, 10 Dec 2026): six millennials born 1988 to 1996 and six older Gen Z born 1997 to 2003, spread by city, region, home language and solver type. It replaces the first seven-person panel from 10 Dec, which had a 55-year-old uncle and a three-generation rule.
 
@@ -48,7 +48,7 @@ A puzzle passes only if both audiences can solve it.
 * **Facts and tone:** any fact a solver doubts is checked against a source; anything two solvers call cringe or mean is rewritten.
 * **Difficulty by level:** aim for about 70% of main clues solved unaided on the Mini, 60% on Midi and 50% on Mega.
 
-Whether a panel failure blocks a merge straight away, or only goes in the report for the first two weeks, is still Arvind's call (see "Needs a decision" in `docs/STATUS.md`). Either way, a stricter rule never empties the queue: if a batch fails close to its deadline, it ships with the report and the failing clues are fixed in a follow-up PR.
+**The panel is a merge gate** (Arvind, 10 Dec 2026): a batch merges only after the panel has reviewed it and every puzzle passes. Failing clues are rewritten and replayed until they pass. If a batch is close to its deadline and still failing, the queue mustn't run dry: tell Arvind which clues fail, so he can decide whether to merge with them or rewrite more.
 
 ## Report format
 
