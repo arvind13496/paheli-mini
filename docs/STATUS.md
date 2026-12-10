@@ -2,7 +2,7 @@
 
 The single source of truth for every chat and Claude Code session working on Paheli. Read it before starting. Update it before finishing. If something here is wrong or out of date, fix it here rather than working around it.
 
-Last updated: 9 Dec 2026, by a web Claude Code session (the weekly batch task now auto-merges).
+Last updated: 10 Dec 2026, by a web Claude Code session (iOS rows: design system PR, signing).
 
 ## Where everything lives
 
@@ -39,13 +39,14 @@ Shared contracts (the puzzle feed format, `puzzles/manifest.json`, saved-data ke
 - Midi and Mega: first week, 18 to 24 Nov, published (arvind13496/paheli-mini#19, merged 14 Nov). Mega has 8 cryptic clues a day.
 - Mini puzzles published through 23 Dec (batches b001 to b008; b008 built and merged on 9 Dec, ahead of its 13 Dec deadline). Every batch since b005 has gone in late: b005 on 25 Nov (nightly check failed 22 to 25 Nov), b006 (arvind13496/paheli-mini#26) on 3 Dec (check failed 30 Nov to 2 Dec; 3 Dec had no puzzle until then), b007 (arvind13496/paheli-mini#29, opened 6 Dec) on 9 Dec, the last day before 10 Dec would have had no Mini (check failed 7 to 9 Dec). The next Mini batch (24 to 30 Dec) must merge by 20 Dec.
 - Midi and Mega published through 29 Dec (week 3 in arvind13496/paheli-mini#25, week 4 in #27, merged 3 Dec; week 5 in b007, #29, merged 9 Dec; week 6 in b008, merged 9 Dec). Week 7 (30 Dec to 5 Jan) must merge by 26 Dec.
-- iOS app: runs on Arvind's iPhone only (free signing, reinstall every 7 days). Matches web v1.9.0: the Aasaan clue (paheli-ios `822d728`), the archive and stamp card (arvind13496/paheli-ios#2), and Midi and Mega with the landing (arvind13496/paheli-ios#3), all on paheli-ios `main`. Uses the web fonts (Young Serif, Libre Franklin, Source Serif 4) since arvind13496/paheli-ios#4. Play screen redesigned in Figma and ported (arvind13496/paheli-ios#5, #6): header with the timer centred and pause plus a "more" menu (check, reveal, clear, archive); the grid is pinned and fixed at the column width (361pt on iPhone 16), the same for every clue and on archive days; the clue bar is always two lines tall. The easier-clue button reads "Clue" on iOS (web still says "Aasaan clue"); the tag after use and the toast still say "Aasaan clue". Puzzle files are fetched fresh on each launch with an on-device copy for offline. 26 unit tests pass on the iPhone 16.
+- iOS app: runs on Arvind's iPhone only (free signing, reinstall every 7 days). Matches web v1.9.0: the Aasaan clue (paheli-ios `822d728`), the archive and stamp card (arvind13496/paheli-ios#2), and Midi and Mega with the landing (arvind13496/paheli-ios#3), all on paheli-ios `main`. Uses the web fonts (Young Serif, Libre Franklin, Source Serif 4) since arvind13496/paheli-ios#4. Play screen redesigned in Figma and ported (arvind13496/paheli-ios#5, #6): header with the timer centred and pause plus a "more" menu (check, reveal, clear, archive); the grid is pinned and fixed at the column width (361pt on iPhone 16), the same for every clue and on archive days; the clue bar is always two lines tall. The easier-clue button reads "Clue" on iOS (web still says "Aasaan clue"); the tag after use and the toast still say "Aasaan clue". Puzzle files are fetched fresh on each launch with an on-device copy for offline. 26 unit tests pass on the iPhone 16. Re-signed and reinstalled on 10 Dec after the free profile expired (Xcode had no Apple ID signed in); it builds, installs and launches on the iPhone 16, and the profile runs out again about 17 Dec.
 
 ## In flight
 
 | Work | Owner | Where | State |
 |---|---|---|---|
 | Player flow with levels | Web session | Figma file above | Landing screen, level cards, result with "Up next" and reminder: proposals, not built |
+| iOS design system: shared tokens, Swift components, a gallery view, and the web token CSS | iOS session | arvind13496/paheli-ios#8 (draft, branch `design-system`) | Opened 10 Dec; built and run on the iPhone 16. Not merged. Theme.swift now reads the tokens; no behaviour change intended |
 
 ## Next up (in order)
 
