@@ -2,7 +2,7 @@
 
 The single source of truth for every chat and Claude Code session working on Paheli. Read it before starting. Update it before finishing. If something here is wrong or out of date, fix it here rather than working around it.
 
-Last updated: 9 Dec 2026, by a web Claude Code session (the weekly batch task now auto-merges).
+Last updated: 10 Dec 2026, by a Claude Code session (clue overhaul: style guide, cross-week repeat rules, 207 queued clues rewritten).
 
 ## Where everything lives
 
@@ -46,6 +46,7 @@ Shared contracts (the puzzle feed format, `puzzles/manifest.json`, saved-data ke
 | Work | Owner | Where | State |
 |---|---|---|---|
 | Player flow with levels | Web session | Figma file above | Landing screen, level cards, result with "Up next" and reminder: proposals, not built |
+| Clue overhaul | Claude Code session | PRs #34 (11 and 12 Dec) and the clue-overhaul PR | Draft PRs for Arvind to merge, #34 first |
 
 ## Next up (in order)
 
@@ -76,6 +77,7 @@ The iOS `PlayerStore` mirrors these names and JSON shapes.
 
 ## Decisions (newest first)
 
+- 10 Dec: Clues get stricter (Arvind asked for "a more detailed job at fixing it"). `docs/clue-style.md` now has the three-reader test (a 55-year-old, a 21-year-old and a 34-year-old should each get most clues), India-first references, a weak-pattern table and the repeat rules. The checker fails, from 12 Dec: a clue reused word for word from any earlier puzzle, and a clue within 60 days that is too close to an earlier clue for the same answer. From 24 Dec (Mini) and 30 Dec (Midi, Mega): a desi answer in any level within 14 days, and a 5+ letter answer in another level within 7 days. `node tools/check.mjs puzzles/ --repeats` lists names and titles used twice within 14 days, for a human to judge. `docs/playtest-panel.md` is the seven-solver panel each batch runs before merging. `tools/reclue.mjs` rewrites clues in published future puzzles without touching grids.
 - 9 Dec: The daily check warns when any level has fewer than 7 future days published, and still fails below 3 (Arvind, in the project thread). The warning is a GitHub issue, "Puzzles running low", opened by the daily workflow and assigned to Arvind, so GitHub emails him; it gets a comment each day it stays low and closes itself once every level is back to 7 or more. Free: Actions plus issues, no other service. Code: `--warn 7` in `tools/check.mjs`, `tools/low-buffer-issue.sh`.
 - 9 Dec: Claude merges every Paheli pull request (web and iOS) once its checks pass and it has no conflicts; don't wait for Arvind (Arvind, in the project thread). This widens the batch-only rule below.
 - 9 Dec: Auto-merge the weekly puzzle batch PR once its checks pass; don't wait for Arvind (Arvind, in the project thread). This replaces "It never merges" in the 26 Nov entry. The scheduled task's own prompt on Arvind's Mac (`~/.claude/scheduled-tasks/paheli-weekly-batch/SKILL.md`) was updated on 9 Dec to auto-merge. First used on b008.
@@ -101,6 +103,7 @@ The iOS `PlayerStore` mirrors these names and JSON shapes.
 
 ## Needs a decision (from Arvind)
 
+- The weekly batch task's prompt lives on Arvind's Mac, so it doesn't yet run `--repeats` or the playtest panel. Add both to `~/.claude/scheduled-tasks/paheli-weekly-batch/SKILL.md` (a short paragraph pointing to `docs/clue-style.md` and `docs/playtest-panel.md`).
 - Reminders: the return hooks doc says web push (on iPhone only after "Add to Home Screen", plus a free sender service). The levels plan says start with a calendar reminder (no server) and add push later. Copy differs too: "Kal ka Mini ready hone par bataun?" / "Haan, batao" in the hooks doc, "Kal ki paheli ka reminder chahiye?" in the Figma flow. Pick one before building.
 - From the return hooks doc, not in any build plan yet: streak freeze, themed days with a tomorrow teaser, emoji-grid share text, shared links landing on the friend's puzzle, add to home screen after the 3rd solve. (The monthly stamp card is decided and built; see 14 Nov.) Which come before levels?
 - Combined "any level" streak on top of the per-level streaks? (v1.9.0 ships per-level only.)

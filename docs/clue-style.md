@@ -4,7 +4,7 @@ Claude reads this guide before writing every batch, and Arvind can refer to it d
 
 ## Audience and voice
 
-* Indian millennials first; Gen Z is welcome.
+* Indian millennials first; Gen Z is welcome. Their parents play too.
 * The voice is a witty friend, not a quiz master. Clues should make people smile or groan, and every answer should feel fair once revealed.
 * Write in English, with Hinglish where it's natural ("bas ek aur episode"). Answers use Roman letters only.
 
@@ -33,6 +33,51 @@ Ease off:
 * Relatives as the punchline (uncle, aunty, Mummy, Dadi) and wedding or sangeet jokes. At most one family clue per puzzle, and never the uncle-at-the-shaadi joke.
 * Generic "desi household" observations with no specific reference behind them. A clue should point at a real show, film, ad, brand, song or meme whenever it can.
 
+## Who has to get it: the three-reader test
+
+Since 10 Dec 2026 every clue is written for three readers at once: a Gen Z solver (19 to 25, reels, BGMI, quick commerce), a millennial (30 to 40, 90s and 2000s TV, cricket, ads) and a parent's-generation solver (50s, newspapers, Doordarshan, Hindi film classics). They live in different cities and speak different first languages.
+
+* **Main clue:** at least two of the three should be able to get it without crossings.
+* **Easier clue:** all three should get it. If the main clue leans on one generation (the Hutch pug, Snapchat, a 2026 ad), the easier clue must be plain and generation-free.
+* **Regional slang** (TAPRI, BINDAAS, ADDA): say where it's from, or give a plain definition alongside it.
+* **If only one group would get it, rewrite it.** A reference that only Gen Z or only a 55-year-old knows belongs in the `why` line, not the clue.
+
+## India first: no Western-only references
+
+The playtest's biggest misses were references that only work if you grew up on American TV: ELM through *A Nightmare on Elm Street*, TAR as "Jack, a sailor", "out of WHACK". Reach for the Indian hook first.
+
+* Bad: "Street of Freddy Krueger's nightmares" (ELM). Better: a plain "Broad-leaved shade tree", with the horror film moved to the `why` line.
+* A global reference is fine when India knows it too: Inside Out, Mario, One Direction, Twilight, Ctrl+Z, WhatsApp. Ask whether an Indian 40-year-old who doesn't watch Hollywood would know it.
+* Crosswordese with no life in India (ESNE, OLIO, MESA "to a Spaniard") gets a plain definition at least. Better still, keep it out of the grid.
+
+## Repeats: what daily players notice
+
+Someone who plays all three levels every day sees about 45 clues a day. They notice:
+
+* **The same clue twice.** Never reuse a clue's wording, in any level, ever. If an answer comes back, find a new angle. The checker fails a word-for-word repeat and a near-repeat (same answer, mostly the same words) within 60 days.
+* **The same answer in two levels in one week.** GOA on 3, 6 and 14 Dec read as a rerun. The checker fails a desi or proper-noun answer (anything in `tools/fill/desi.txt`) that appears in any level within 14 days, and any answer of 5 or more letters that appears in another level within 7 days. Both rules apply to the first weeks not yet built when they were added: Mini from 24 Dec 2026, Midi and Mega from 30 Dec 2026.
+* **The same reference.** Kal Ho Naa Ho on 4 and 18 Dec, Indiana Jones on 7 and 23 Dec, Dil Chahta Hai's Goa trip on 21 Nov and 12 Dec. Use a film, show, ad, person or meme at most once in 14 days across all levels. `node tools/check.mjs puzzles/ --repeats` lists shared titles and names close together; read it before writing a batch.
+* **The same joke shape.** "Like a topper after results", "at every desi wedding". Vary the setting.
+
+## Weak clue patterns to fix on sight
+
+From the 10 Dec playtest, with the rewrites that worked:
+
+| Pattern | Before | After |
+|---|---|---|
+| Borrowed line from another culture | ITS: "'___ not you, ___ me': the oldest breakup line" | "Belonging to it, like a phone and ___ charger" |
+| One-generation reference with no fallback | SNAP: "Insta's yellow, ghost-logo rival" | "Break with a crack, like a fresh papad" (Snapchat moves to the easier clue) |
+| Niche ad or artist | GYM: a 2026 Boldfit ad line | "Where leg day happens, and gets skipped" |
+| Wrong or loose fact | TREK: "Hampta Pass, for one" (it's a pass) | "What people go to Himachal's Hampta Pass for" |
+| Awkward image that needs re-reading | TEND: "...as Mumbai weather does to humidity" | "Look after, like a mali does his garden" |
+| Dictionary-only riddle | SEES: "What a seer does" | "Spots, like a TTE does a ticketless passenger" |
+
+Other signs of a weak clue: it is only a dictionary definition when a desi hook was easy ("Plead"), it explains the joke inside the clue, it needs the `why` line to make sense, or it uses a relative as the punchline.
+
+## Playtest each batch before it merges
+
+Every batch gets a blind playtest by a seven-person panel, on top of the checker, the GK source check and the editor review. `docs/playtest-panel.md` has the panel, the prompt and the report format. A clue that fewer than two of the three age groups solve without crossings gets rewritten before the batch merges.
+
 ## Every clue needs three texts
 
 * `clue`: the main clue.
@@ -43,7 +88,10 @@ Ease off:
 
 * An answer never appears as a whole word in its own clue, its easier clue or the puzzle title.
 * Titles never contain any answer from the grid.
-* No answer repeats within 14 days either side of its date, and no word appears twice in one grid.
+* No answer repeats within 14 days either side of its date in the same level, and no word appears twice in one grid.
+* No 4+ letter answer appears in two levels on the same day.
+* No clue text is ever reused, and no clue repeats most of the words of an earlier clue for the same answer within 60 days (puzzles from 12 Dec 2026 on).
+* From 24 Dec 2026 (Mini) and 30 Dec 2026 (Midi, Mega): no answer from `tools/fill/desi.txt` in any level within 14 days, and no 5+ letter answer in another level within 7 days.
 * Grids are 5x5. Every white square belongs to both an Across and a Down answer, and every answer has at least 3 letters.
 * Before writing, get the used-answer list with `node tools/check.mjs --used` and avoid those answers.
 

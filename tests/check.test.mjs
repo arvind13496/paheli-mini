@@ -178,6 +178,8 @@ function levelBatch(dir) {
   const mini = { ...clone(samples[1]), date: "2026-12-01" };
   const midi = { ...clone(levels[0]), date: "2026-12-01" };
   const midi2 = { ...clone(levels[0]), date: "2026-12-20", title: "Second Midi" };
+  // Same grid as the first Midi, so give it fresh clue text: reusing a clue word for word fails from CLUE_RULES_FROM on.
+  for (const [id, c] of Object.entries(midi2.clues)) c.clue = `Fresh wording for slot ${id}`;
   const mega = { ...clone(levels[1]), date: "2026-12-02" };
   const file = path.join(dir, "batch.json");
   fs.writeFileSync(file, JSON.stringify({ batch: "t", records: [mini, midi, midi2, mega] }));
@@ -227,4 +229,57 @@ test("published mode flags a level file missing from the manifest", async () => 
   const m = JSON.parse(fs.readFileSync(mp, "utf8")); m.levels.midi.dates = ["2026-12-01"];
   fs.writeFileSync(mp, JSON.stringify(m));
   assert.ok(checkPublished(puzzlesDir, { today: "2026-11-20" }).errors.some((x) => /puzzles\/midi\/2026-12-20\.json is not in the manifest/.test(x)));
+});
+
+// ---------- repeats across weeks (clue text, near-repeats, answers across levels) ----------
+import { CLUE_RULES_FROM, ANSWER_RULES_FROM, clueSimilarity, references } from "../tools/check.mjs";
+
+const freshClues = (rec) => { for (const [id, c] of Object.entries(rec.clues)) c.clue = `Fresh wording for slot ${id}`; return rec; };
+
+test("a clue reused word for word fails from CLUE_RULES_FROM on, in any level and any gap", () => {
+  const first = { ...clone(levels[0]), date: CLUE_RULES_FROM };
+  const later = freshClues({ ...clone(levels[0]), date: "2027-03-01" });
+  later.clues["1A"].clue = first.clues["1A"].clue;
+  assert.ok(errs([first, later]).some((x) => /^midi 2027-03-01: 1A \(FACT\) reuses the clue of midi 2026-12-12 1A/.test(x)));
+  // Before the cutoff the same pair passes, so the archive stays valid.
+  const old1 = { ...clone(levels[0]), date: "2026-11-01" };
+  const old2 = { ...clone(old1), date: "2026-11-20" };
+  assert.deepEqual(errs([old1, old2]), []);
+});
+
+test("a near-repeat clue for the same answer fails within NEAR_REPEAT_DAYS", () => {
+  const first = { ...clone(levels[0]), date: "2026-12-12" };
+  const later = freshClues({ ...clone(levels[0]), date: "2027-01-20" });
+  later.clues["1A"].clue = "Stranger than fiction, as they say";
+  assert.ok(clueSimilarity(later.clues["1A"].clue, first.clues["1A"].clue) >= 0.5);
+  assert.ok(errs([first, later]).some((x) => /1A \(FACT\) is too close to the clue on midi 2026-12-12/.test(x)));
+  later.date = "2027-03-01"; // more than 60 days later
+  assert.ok(!errs([first, later]).some((x) => /too close/.test(x)));
+});
+
+test("answers across levels: desi ones stay out for two weeks, other 5+ letter ones for a week, from ANSWER_RULES_FROM on", () => {
+  const midi = { ...clone(levels[0]), date: "2027-01-05" };
+  const mega = freshClues({ ...clone(levels[1]), date: "2027-01-15" });
+  mega.grid[6] = "ACHAR#SON"; // 20A becomes ACHAR (on the desi list), which the Midi also has
+  assert.ok(errs([midi, mega]).some((x) => /^mega 2027-01-15: ACHAR is also in the midi puzzle on 2027-01-05 \(a desi answer/.test(x)));
+  mega.date = "2027-01-25";
+  assert.ok(!errs([midi, mega]).some((x) => /ACHAR is also/.test(x)), "three weeks later is fine");
+  mega.grid[6] = "SEVEN#SON"; // not on the desi list
+  mega.date = "2027-01-10";
+  assert.ok(errs([midi, mega]).some((x) => /^mega 2027-01-10: SEVEN is also in the midi puzzle on 2027-01-05 \(a 5\+ letter answer/.test(x)));
+  mega.date = "2027-01-15";
+  assert.ok(!errs([midi, mega]).some((x) => /SEVEN is also/.test(x)), "ten days later is fine for a non-desi answer");
+  // Puzzles from before the level's start date keep the old rule.
+  const oldMidi = { ...clone(midi), date: "2026-12-20" }, oldMega = { ...clone(mega), date: "2026-12-24" };
+  oldMega.grid[6] = "ACHAR#SON";
+  assert.ok(oldMega.date < ANSWER_RULES_FROM.mega);
+  assert.ok(!errs([oldMidi, oldMega]).some((x) => /ACHAR is also/.test(x)));
+});
+
+test("references() picks out names and quoted titles, not ordinary capitalised words", () => {
+  const plain = new Set(["after", "like"]);
+  const r = references("Like Rahul in 'Kuch Kuch Hota Hai', after Shah Rukh Khan's hit", plain);
+  assert.ok(r.has("kuch kuch hota hai"));
+  assert.ok([...r].some((x) => /shah rukh/.test(x)));
+  assert.ok(!r.has("like") && !r.has("after"));
 });
