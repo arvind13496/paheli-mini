@@ -2,7 +2,7 @@
 
 The single source of truth for every chat and Claude Code session working on Paheli. Read it before starting. Update it before finishing. If something here is wrong or out of date, fix it here rather than working around it.
 
-Last updated: 10 Dec 2026, by a Claude Code session (clue overhaul: style guide, cross-week repeat rules, 207 queued clues rewritten).
+Last updated: 12 Dec 2026, by a Claude Code session (fact check of queued clues, 13 to 29 Dec: 11 clue fixes).
 
 ## Where everything lives
 
@@ -46,7 +46,8 @@ Shared contracts (the puzzle feed format, `puzzles/manifest.json`, saved-data ke
 | Work | Owner | Where | State |
 |---|---|---|---|
 | Player flow with levels | Web session | Figma file above | Landing screen, level cards, result with "Up next" and reminder: proposals, not built |
-| Clue overhaul | Claude Code session | PRs #34 (11 and 12 Dec) and the clue-overhaul PR | Draft PRs for Arvind to merge, #34 first |
+| Clue overhaul | Claude Code session | PRs #34, #35, #37 | Merged 11 Dec |
+| Fact check of queued clues (13 to 29 Dec) | Claude Code session | Branch `fact-check-queued-clues` | Draft PR: 11 clue fixes (wrong facts, mismatched `why` lines, two repeated references) |
 
 ## Next up (in order)
 
