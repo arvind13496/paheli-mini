@@ -10,7 +10,9 @@ Every batch session reads this before writing clues, uses a few entries each wee
 - No politics, religion or caste, crime or tragedies, and nothing mean about a group (see `docs/clue-style.md`).
 - Last cross-check: 25 Nov 2026, by asking Grok and Google Antigravity and then confirming every item against major outlets.
 
-## Fresh (Dec 2025 to Dec 2026)
+## Fresh (Jan 2026 to Dec 2026)
+
+Note (20 Dec 2026): `docs/clue-style.md` lets a topical "now" clue run only 90 days after its event, so most dated entries below can no longer be clued as current news. Use them as plain references or in `why` lines, and prefer entries from the last 90 days.
 
 ### Cricket and sport
 - **T20 World Cup 2026**: India beat New Zealand by 96 runs in the Ahmedabad final, the first team to defend the title and the first to win it three times; Bumrah was player of the final, Sanju Samson player of the tournament. Mar 2026. Answer: SAMSON, BUMRAH, KIWIS. Source: https://www.aljazeera.com/sports/2026/3/8/t20-world-cup-final-india-defeat-new-zealand-by-96-runs-for-third-title. Added 2026-11-25. Used 2026-12-07 (Mini).
@@ -18,11 +20,10 @@ Every batch session reads this before writing clues, uses a few entries each wee
 - **RCB win the IPL again**: beat Gujarat Titans by 5 wickets in the Ahmedabad final, Kohli 75 not out; "Ee sala cup namdu" came true again. May/Jun 2026. Answer: NAMDU, KOHLI. Source: https://www.iplt20.com/news/4377/tata-ipl-2026-final-rcb-v-gt-match-report (confirms Kohli 75 not out). Added 2026-11-25. `verify` (exact date). Used 2026-12-08 (Mini).
 - **WPL 2026**: RCB beat Delhi Capitals by 6 wickets in Vadodara, Smriti Mandhana 87 off 41; Delhi lost a fourth straight final. Feb 2026. Answer: SMRITI. Source: https://www.outlookindia.com/sports/cricket/royal-challengers-bengaluru-vs-delhi-capitals-wpl-2026-final-toss-update-playing-xis-rcb-vs-dc-match-report. Added 2026-11-25. Used 2026-12-16 (Midi).
 - **Asian Games 2026, Aichi-Nagoya**: India 4th with 85 medals (21 gold); both hockey teams won gold. Sep to Oct 2026. Answer: NAGOYA. Source: https://www.businesstoday.in/sports/story/asian-games-2026-india-end-historic-campaign-with-85-medals-including-21-gold-559326-2026-10-03. Added 2026-11-25. Used 2026-12-16 (Mini; 4th place confirmed on https://en.wikipedia.org/wiki/2026_Asian_Games_medal_table).
-- **Gukesh vs Sindarov**: Gukesh defends his world chess title against Uzbekistan's Javokhir Sindarov in Geneva, 24 Nov to 12 Dec 2026. Answer: GUKESH. Source: https://en.chessbase.com/post/world-championship-2026-1. Added 2026-11-25. Game 1 was 24 Nov at the Fondation Martin Bodmer, Cologny, near Geneva. Ongoing: update after 12 Dec. Used 2026-12-13 (Midi).
+- **Gukesh vs Sindarov**: Gukesh defended his world chess title against Uzbekistan's Javokhir Sindarov in Geneva, 24 Nov to 12 Dec 2026. Answer: GUKESH. Source: https://en.chessbase.com/post/world-championship-2026-1. Added 2026-11-25. Game 1 was 24 Nov at the Fondation Martin Bodmer, Cologny, near Geneva. Result: Sindarov won 7.5-5.5 (decided in game 13, 10 Dec) and became the 19th undisputed world champion; source https://www.chess.com/news/view/sindarov-world-champion-gukesh-11-conclusions. Answer: ENDED. Used 2026-12-13 (Midi), 2027-01-02 (Mega; "Gukesh's world-title reign came to a close").
 
 ### Film, TV and OTT
 - **Jailer 2**: Rajinikanth's sequel, the first Tamil film past ₹800 crore worldwide (released 15 Oct). Oct 2026. Answer: JAILER, RAJINI. Source: https://www.khaleejtimes.com/entertainment/jailer-2-first-tamil-film-to-collect-rs-8-billion-global-box-office. Added 2026-11-25. Used 2026-12-19 (Midi).
-- **FA9LA dance**: Akshaye Khanna's unscripted entry dance to Flipperachi's Arabic track, which hit No. 1 on Shazam's global chart. Dec 2025. Answer: AKSHAYE. Source: https://www.shazam.com/artist/flipperachi/1503390813. Added 2026-11-25. Clue the dance and the actor only, never the film (see "Needs Arvind's call"). 6 Dec 2026: the Shazam source page no longer renders without JavaScript, and every other source found names the film, so the weekly batch skipped it.
 - **Taskaree: The Smuggler's Web**: Neeraj Pandey's Netflix series with Emraan Hashmi as a Mumbai airport customs officer, the first Indian series to top Netflix's global non-English TV list. Jan 2026. Answer: TASKAREE. Source: https://en.wikipedia.org/wiki/Taskaree. Added 2026-11-25. Used 2026-12-15 (Midi).
 - **Panchayat Season 5**: back to Phulera on Prime Video, 3 Dec 2026. Answer: PHULERA, SACHIV. Source: https://www.khaleejtimes.com/entertainment/panchayat-season-5-release-date (confirmed: premieres 3 Dec). Added 2026-11-25. Used 2026-12-09 (Mini).
 - **Kyunki 2 ends**: Tulsi's reboot ran 29 Jul 2025 to 20 Oct 2026, 450 episodes against a plan of 167. Answer: TULSI. Source: https://www.outlookindia.com/art-entertainment/television/ektaa-kapoor-bids-an-emotional-goodbye-to-kyunki-saas-bhi-kabhi-bahu-thi-2-after-450-episodes. Added 2026-11-25. Clue the show and Tulsi only, not the lead actor. Used 2026-12-20 (Mega).
@@ -33,7 +34,6 @@ Every batch session reads this before writing clues, uses a few entries each wee
 - **Diljit's Aura India tour**: 7 cities, Delhi (30 Oct) to Lucknow (5 Dec), via Narendra Modi Stadium (21 Nov). Nov 2026. Source: https://www.businesstoday.in/india/story/diljit-dosanjh-brings-aura-home-7-city-india-tour-kicks-off-in-delhi-on-nov-1-7th-show-announced-in-chandigarh-559716-2026-10-06 (lists Lucknow on 5 Dec; a 7th Chandigarh show was announced, so don't call Lucknow the last stop). Added 2026-11-25. Used 2026-12-05 (Mini).
 - **Lollapalooza India 2026**: Linkin Park's first India show headlined the festival at Mahalaxmi Race Course, 24 to 25 Jan. Jan 2026. Answer: LOLLA, LINKIN. Source: https://news.livenationentertainment.com/news/linkin-park-playboi-carti-yungblud-and-kehlani-to-headline-lollapalooza-india-2026. Added 2026-11-25. Used 2026-12-13 (Mega).
 - **Hanumankind's HOMERUN tour**: the "Big Dawgs" rapper's homecoming shows in Kochi (18 Jan) and Bengaluru (1 Feb). Jan 2026. Answer: HOMERUN. Source: https://in.eventfaqs.com/2025/12/23/hanumankind-announces-homerun-tour-in-india-set-for-kochi-and-bengaluru-in-early-2026/. Added 2026-11-25. Used 2026-12-15 (Mega).
-- **Tyla in Mumbai**: the South African singer's first India show, with "Mumbai" written in her hair and a bindi. Dec 2025. Answer: TYLA, BINDI. Source: https://www.freepressjournal.in/lifestyle/desi-queen-tyla-south-african-singer-writes-mumbai-on-her-hair-puts-bindi-on-forehead-for-first-india-concert-watch. Added 2026-11-25.
 
 ### Ads and brands
 - **Zomato wishes Swiggy**: an unnamed, Swiggy-orange print ad in the Times of India saying "thank you for pushing us to be better". Aug 2026. Answer: SWIGGY, ORANGE. Source: https://www.manifest-media.in/advertising/060826/zomato-wishes-swiggy-a-happy-birthday-with-a-minimalist-times-of-india.html. Added 2026-11-25. Used 2026-12-09 (Midi).
@@ -43,11 +43,9 @@ Every batch session reads this before writing clues, uses a few entries each wee
 - **Swiggy "Scan a Heart"**: Valentine's week AI feature where scanning a heart-shaped object unlocked discounts. Feb 2026. Answer: HEART. Source: https://www.afaqs.com/news/advertising/brands-release-new-love-stories-for-valentines-day-2026-campaigns-11101344. Added 2026-11-25. Used 2026-12-12 (Mini).
 - **McDonald's Buddy Meal**: Sara Arjun recreates her 2011 park-bench McDonald's ad as the new ambassador. Mar 2026. Answer: BUDDY. Source: https://manifest-media.in/video/campaigns/100326/mcdonalds-reunites-with-sara-arjun-on-the-same-park-bench-for-a-new.html. Added 2026-11-25. Tagline spelling varies.
 - **Traya "Proof Hai Boss"**: hair-care brand's customer-proof campaign, later fronted by Rajkummar Rao. Apr 2026 on. Answer: PROOF. Source: https://www.mediainfoline.com/advertising/rajkummar-rao-fronts-the-next-phase-of-trayas-proof-hai-boss-campaign-built-on-real-consumer-results. Added 2026-11-25.
-- **McVitie's "Shuru Kisne Kiya?"**: digestive-biscuit maker plays with Indianisms like reserving a seat with a hanky. Dec 2025. Answer: SHURU. Source: https://www.afaqs.com/news/marketing-initiatives/mcvities-shuru-kisne-kiya-campaign-celebrates-the-mystery-of-indian-rituals-and-a-186-year-legacy-11101896. Added 2026-11-25.
 - **CRED, Rakhi Sawant on loan stacking**: Rakhi in winter gear beside a snowman in a metro. Answer: SNOWMAN. Source: https://theprint.in/feature/vigyapanti/cred-rakhi-sawant-loan-stacking-indian-advertisement/3067418/. Added 2026-11-25. `verify` (month: Oct 2026 or Oct 2023)
 
 ### Memes and internet
-- **"Malik, thoda galti ho gayi"**: creator Manish Patel's apology clip, used for every office or home blunder. Late 2025. Answer: GALTI. Source: https://theprint.in/feature/6-7-waah-shampy-waah-memes-2025/2815262. Added 2026-11-25.
 
 ### Everyday India
 - **Vande Bharat Sleeper**: India's first sleeper Vande Bharat, Kamakhya to Howrah from 22 Jan 2026 (Howrah to Kamakhya from 23 Jan). Answer: SLEEPER. Source: https://www.business-standard.com/india-news/india-first-vande-bharat-sleeper-train-launch-kamakhya-howrah-fare-route-126012200481_1.html Added 2026-11-25. Clue the train, not the flag-off. Used 2026-12-17 (Mini).
@@ -57,6 +55,12 @@ Every batch session reads this before writing clues, uses a few entries each wee
 - **JioHotstar**: Hotstar and JioCinema merged on 14 Feb 2025. Source: https://en.wikipedia.org/wiki/JioCinema. Added 2026-11-25.
 
 ## 2025
+
+- **FA9LA dance**: Akshaye Khanna's unscripted entry dance to Flipperachi's Arabic track, which hit No. 1 on Shazam's global chart. Dec 2025. Answer: AKSHAYE. Source: https://www.shazam.com/artist/flipperachi/1503390813. Added 2026-11-25. Clue the dance and the actor only, never the film (see "Needs Arvind's call"). 6 Dec 2026: the Shazam source page no longer renders without JavaScript, and every other source found names the film, so the weekly batch skipped it.
+- **Tyla in Mumbai**: the South African singer's first India show, with "Mumbai" written in her hair and a bindi. Dec 2025. Answer: TYLA, BINDI. Source: https://www.freepressjournal.in/lifestyle/desi-queen-tyla-south-african-singer-writes-mumbai-on-her-hair-puts-bindi-on-forehead-for-first-india-concert-watch. Added 2026-11-25.
+- **McVitie's "Shuru Kisne Kiya?"**: digestive-biscuit maker plays with Indianisms like reserving a seat with a hanky. Dec 2025. Answer: SHURU. Source: https://www.afaqs.com/news/marketing-initiatives/mcvities-shuru-kisne-kiya-campaign-celebrates-the-mystery-of-indian-rituals-and-a-186-year-legacy-11101896. Added 2026-11-25.
+- **"Malik, thoda galti ho gayi"**: creator Manish Patel's apology clip, used for every office or home blunder. Late 2025. Answer: GALTI. Source: https://theprint.in/feature/6-7-waah-shampy-waah-memes-2025/2815262. Added 2026-11-25.
+- **Rupee crosses 90**: the rupee fell past 90 to the US dollar for the first time on 3 Dec 2025. Answer: RUPEE. Source: https://telanganatoday.com/rupee-breaches-90-per-dollar-for-first-time-hits-new-all-time-low. Added 2026-12-20. Past the 90-day window for a topical clue.
 
 - **Stranger Things brand ads**: India Post, Amul and KitKat posted Upside Down-themed ads for Season 5. Nov to Dec 2025. Answer: VECNA. Source: https://theprint.in/feature/vigyapanti/india-post-amul-and-even-boroline-indian-brands-are-cashing-in-on-stranger-things-hype/2804891. Added 2026-11-25. Used 2026-12-10 (Midi).
 - **"Chikiri Chikiri"**: A R Rahman song from Ram Charan's *Peddi*; its hook step spawned lakhs of reels. Nov 2025. Answer: CHIKIRI. Source: https://en.wikipedia.org/wiki/Chikiri_Chikiri. Added 2026-11-25. Used 2026-12-10 (Mega).
@@ -75,7 +79,8 @@ Every batch session reads this before writing clues, uses a few entries each wee
 - **Diljit Dosanjh, Dil-Luminati tour**: India leg 26 Oct to 29 Dec 2024 (Delhi to Guwahati); don't state a city count. Source: https://rollingstoneindia.com/diljit-dosanjh-dil-luminati-india-tour-dates-cities-tickets/. Added 2026-11-25. Used 2026-11-26 (Mini).
 - **2024 T20 World Cup win**: Barbados, 29 Jun 2024, with Suryakumar's boundary catch to dismiss Miller in the final over. Source: https://www.espncricinfo.com/ci/content/story/1492298.html. Added 2026-11-25. Used 2026-11-29 (Mini).
 - **Laapataa Ladies** (2024), India's Oscar entry. **Stree 2** (2024). **12th Fail** (2023), "restart". Added 2026-11-25.
-- **Pushpa 2** (Dec 2024): "Fire nahi, wildfire hai". Answer: WILDFIRE. Source: https://en.wikipedia.org/wiki/Pushpa_2:_The_Rule. Added 2026-11-25. ("Jhukega nahi" is from Pushpa 1, 2021.)
+- **Pushpa 2** (Dec 2024): "Fire nahi, wildfire hai". Answer: WILDFIRE. Source: https://en.wikipedia.org/wiki/Pushpa_2:_The_Rule. Added 2026-11-25. ("Jhukega nahi" is from Pushpa 1, 2021.) Used 2027-01-03 (Midi; Pushpa 1's "flower samjhe kya? Fire hai main").
+- **Rocky Aur Rani Kii Prem Kahaani** (2023): Karan Johar's romance, Ranveer Singh and Alia Bhatt. Answer: MARRIED. Added 2026-12-20. Used 2026-12-30 (Mega).
 - **Thala for a reason**: Dhoni (jersey 7) meme, from Dec 2023. Added 2026-11-25. Used 2026-12-13 (Midi).
 - **Just looking like a wow**: Jasmeen Kaur's clip, Oct to Nov 2023. Added 2026-11-25.
 - **Moye Moye**: Serbian song turned meme, late 2023. Added 2026-11-25.
@@ -87,6 +92,7 @@ Every batch session reads this before writing clues, uses a few entries each wee
 ### Memes and internet
 - **Priya Prakash Varrier's wink** (Feb 2018), from "Manikya Malaraya Poovi" in *Oru Adaar Love*. Source: https://en.wikipedia.org/wiki/Oru_Adaar_Love. Added 2026-11-26. Used 2026-12-04 (Mini).
 - **Why This Kolaveri Di** (2011): Dhanush's viral song. Answer: WHY. Source: https://en.wikipedia.org/wiki/Why_This_Kolaveri_Di. Added 2026-11-26. Used 2026-12-21 (Mega).
+- **BB Ki Vines** (from 2015): Bhuvan Bam's channel, named after the Vine app. Answer: VINES. Added 2026-12-20. Used 2026-12-31 (Midi).
 - **Binod** (2020) and **Rasode mein kaun tha** (2020, Yashraj Mukhate). Added 2026-11-25.
 - **Pawri ho rahi hai** (Feb 2021): a Pakistani clip India adopted. Don't call it desi-origin. Added 2026-11-25.
 - **Baba Ka Dhaba** (2020): Malviya Nagar eatery that went viral. Keep clues light, because a later dispute followed. Added 2026-11-25. Used 2026-12-01 (Mini).
@@ -94,6 +100,10 @@ Every batch session reads this before writing clues, uses a few entries each wee
 - **Gen Z slang** ("no cap", "rizz", "ok boomer"): use sparingly, as "what the kids say". Added 2026-11-25.
 
 ### Ads and brands
+- **Rasna "I love you Rasna"**: the summer-holiday drink powder jingle. Answer: RASNA. Added 2026-12-20. Used 2027-01-02 (Mega).
+- **Cadbury Gems**: coloured chocolate buttons in a tube. Answer: GEMS. Added 2026-12-20. Used 2026-12-30 (Midi).
+- **Reynolds 045 "use and throw" pens**: school-days ballpoint. Answer: USE. Added 2026-12-20. Used 2027-01-05 (Mega).
+- **Colgate "suraksha chakra"**: the toothpaste ads' protective ring. Answer: TEETH. Added 2026-12-20. Used 2026-12-31 (Mega).
 - **Cadbury cricket-field dance** (1993/94): jingle "Kuch khaas hai hum sabhi mein", remade in 2021. Answer: KHAAS. Added 2026-11-25.
 - **Cadbury "Kuch meetha ho jaaye"**: separate, later campaign. Answer: MEETHA. Added 2026-11-25.
 - **CRED "Indiranagar ka gunda"** (2021): Rahul Dravid road-rage ad. Added 2026-11-25.
@@ -119,11 +129,15 @@ Every batch session reads this before writing clues, uses a few entries each wee
 - **Yes Boss** (1997), SRK. Used 2026-12-15 (Mega). Added 2026-11-30.
 - **Jolly LLB** (2013): Arshad Warsi as a small-time Delhi lawyer. Source: https://en.wikipedia.org/wiki/Jolly_LLB. Answer: LAW. Added 2026-12-06. Used 2026-12-15 (Mini).
 - **Taal** (1999): Subhash Ghai's musical with Aishwarya Rai, Anil Kapoor and Akshaye Khanna, music by A. R. Rahman. Source: https://en.wikipedia.org/wiki/Taal_(film). Answer: TAAL. Added 2026-12-06. Used 2026-12-19 (Mega).
+- **Roja** (1992): Mani Ratnam's film with Arvind Swamy and Madhoo, A. R. Rahman's debut score; the title means "rose". Source: https://en.wikipedia.org/wiki/Roja_(film). Answer: ROJA. Added 2026-12-20. Used 2027-01-01 (Mega).
+- **Vishal Bhardwaj's Shakespeare trilogy**: Maqbool (2003), Omkara (2006), Haider (2014). Source: https://en.wikipedia.org/wiki/Vishal_Bhardwaj. Answer: ADAPTS. Added 2026-12-20. Used 2026-12-31 (Midi).
+- **Taarak Mehta Ka Ooltah Chashmah** (from 2008): endless reruns. Answer: RERUNS. Added 2026-12-20. Used 2026-12-31 (Midi).
 - **Shaktimaan, CID, KBC, Chitrahaar, Malgudi Days, Tinkle's Suppandi**. KBC used 2026-12-16 (Midi); Tinkle used 2026-12-17 (Midi); CID used 2026-12-20 (Mega).
 
 ### Sport
 - **Mary Kom**: six world amateur titles. Source: https://en.wikipedia.org/wiki/Mary_Kom. Used 2026-11-27 (Mini), 2026-12-25 (Mega).
 - **Sehwag**: two Test triple centuries (309, 319). Source: https://en.wikipedia.org/wiki/Virender_Sehwag. Used 2026-11-26 (Mini).
+- **1983 World Cup final**: Kapil Dev's India beat the West Indies at Lord's, 25 Jun 1983. Source: https://en.wikipedia.org/wiki/1983_Cricket_World_Cup_final. Answer: WEST. Added 2026-12-20. Used 2027-01-02 (Midi).
 - **Dhoni's six to win the 2011 World Cup final**. Source: https://en.wikipedia.org/wiki/2011_Cricket_World_Cup_final.
 
 ### Everyday India
