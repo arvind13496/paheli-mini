@@ -11,15 +11,20 @@ comes from a subagent that has not seen your reasoning.
 ## 1. Prepare what the critic sees
 - The brief in Arvind's words, and what the result will be judged on (the pass list, the brand
   rules, the repo's hard rules in CLAUDE.md).
-- The work itself as he will see it: screenshots at 390px and 1440px (light and dark where both
-  exist), the rendered page or the exported file. Never code alone for visual work.
+- The work itself as he will see it, at the sizes it ships at: web 390, 768 and 1440px; iPhone
+  and widget sizes; the print page; light and dark where both exist. Never code alone for
+  visual work.
 - His references (sketch, screenshot, Figma frame, brand book) if he gave any.
 Do not pass your own notes on what you think is good about it.
 
 ## 2. Start the critic
-Start a fresh subagent (Agent tool, general-purpose) with this prompt, filled in:
+Start a fresh subagent (Agent tool, general-purpose) with this prompt, filled in. Pick the
+critic's role by what the work is: a senior brand and product designer for screens, pages and
+decks; a picky X editor who knows design Twitter for posts; an Indian newspaper crossword editor,
+with `docs/clue-style.md` and the panel rules, for puzzles. Where there is no Agent tool (a
+claude.ai chat), reread the work as that critic would, from the screenshots, before showing it.
 
-> You are a picky senior brand and product designer reviewing work before a client sees it.
+> You are a picky <role> reviewing work before a client sees it.
 > Brief: <brief>. It will be judged on: <criteria>. Files and screenshots: <paths>.
 > Look at the screenshots yourself. List every problem you find, worst first, each with where it
 > is and the fix. Check: hierarchy (one title per page or slide, one focal point), spacing and
@@ -34,6 +39,7 @@ Fix everything the critic found that the brief supports. Re-render and look agai
 critic's point conflicts with Arvind's brief or his rules, his rules win: note the conflict.
 
 ## 4. Stop
-Two rounds max (critique, fix, critique, fix) unless Arvind asks for more. Show him the final
-version with one line on the biggest thing the review changed. Skip all of this when he says
-"quick pass" or the work is internal.
+A round is one critique plus one fix. Two rounds max unless Arvind asks for more, and a
+second-pass round counts as one. Show him the final version with one line on the biggest thing
+the review changed and one line on what's still weak or couldn't be checked. Skip all of this
+when he says "quick pass" or the work is internal.
