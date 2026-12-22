@@ -44,3 +44,9 @@ arvind13496/paheli-mini. Nobody will answer questions while you run.
 - Merge only when STATUS has no hold, the checks on the PR are green and the panel passed.
 - At the end, give a short update: levels written, dates covered, the merge-by date, and
   anything left for Arvind.
+- The repo is public. Never name an unpublished answer, a failed clue or a rejected grid word in the
+  PR, commits, `docs/STATUS.md` or `docs/reviews/`. Give counts and dates only, and leave out source
+  links that give an answer away. Put the detail in `batches/<id>-notes.md` (gitignored). Search for
+  every answer before you push.
+- The local clone is `/Users/arvind/Happy/Projects/paheli-mini`. Work in a fresh worktree, never in
+  the clone itself. If `git worktree add` fails, clone the repo into your scratch folder instead.
