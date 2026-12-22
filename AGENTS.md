@@ -16,3 +16,12 @@ Hard rules (set in `.claude/settings.json` and `.github/workflows/check.yml`, 18
 - **You can't finish with failing checks:** a Stop hook (`.claude/hooks/on-stop.sh`) runs the tests and the puzzle check when a session ends and sends it back if either fails, because CI catching it later means a broken day's puzzle. After three failed tries it lets the session stop with a warning; then don't merge until CI passes.
 
 Project basics: the app is `index.html` with `lib/`; puzzles live in `puzzles/` with tools in `tools/`; `npm test` runs the tests (Node 22+). Designs are in `docs/designs/`, clue rules in `docs/clue-style.md`. When the app changes, bump `APP_VERSION` and the `?v=` imports together.
+
+## Testing and review
+
+- Run the tests for what you changed, once. The Stop hook runs `npm test` and the puzzle check when you finish, so don't run them again yourself first. Don't benchmark, compare old and new, or re-run passing tests unless Arvind asks.
+- A clue wording fix needs only `node tools/check.mjs puzzles/`. A new batch, the feed format, `lib/` or the checker's inputs are risky: check as much as you need, including `--buffer 3` and `--repeats`, because a broken feed means a missing day's puzzle.
+- Do what was asked. If you notice other work worth doing, list it at the end and leave it alone.
+- Anything players see (the app in `index.html`, a new batch's clues) gets looked at before you call it done: render the changed view at 390px and 1440px, light and dark. Then have a fresh subagent critique it like a picky designer and crossword editor (`.claude/skills/fresh-critique`), fix what it finds and take one more full pass. Two rounds max.
+- Other sessions' reports and the playtest panel's verdicts are claims to check, not facts. Tally the then/now mix yourself before saying a batch passes.
+- The weekly batch task's prompt is kept in `docs/prompts/weekly-batch.md`, so changes to it are reviewed like code.
