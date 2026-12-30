@@ -3,6 +3,7 @@
 Every batch session reads this before writing clues, uses a few entries each week, and adds new ones it finds. Arvind adds entries any time: tell a session "add to references: ...", edit this file on github.com, or paste a screenshot.
 
 **Rules**
+- This file is public. Don't record a `used` date that would give away an unpublished answer: keep it in `batches/<id>-notes.md` and copy it here once the puzzle has run. b011 (31 Dec 2026 to 12 Jan 2027) has some to copy.
 - One line per entry: **name**, what it is, when it peaked, a source link if there is one, a suggested answer word (3 to 9 letters), `added` date, and `used` dates (puzzle dates where it appeared).
 - `verify` means the details came from memory and must be checked against a source before they go into a GK clue. A pop (N) clue may use the name alone.
 - Fresh means about the last 12 months. Each run moves older entries down a section. Classics are still good for nostalgia clues, never presented as new. The nostalgia sweet spot is 1990 to 2015.
@@ -46,6 +47,9 @@ Note (20 Dec 2026): `docs/clue-style.md` lets a topical "now" clue run only 90 d
 - **CRED, Rakhi Sawant on loan stacking**: Rakhi in winter gear beside a snowman in a metro. Answer: SNOWMAN. Source: https://theprint.in/feature/vigyapanti/cred-rakhi-sawant-loan-stacking-indian-advertisement/3067418/. Added 2026-11-25. `verify` (month: Oct 2026 or Oct 2023)
 
 ### Memes and internet
+- **Fat Dogs of Delhi**: an online contest for the capital's chubbiest dog, run like an election with 64 dogs and campaign posters. 2026. Source: https://www.bbc.com/news/articles/c6x22n1gle1do. Added 2026-12-27.
+- **Swalpa Swalpa Kannada**: a song that teaches newcomers everyday Kannada phrases, viral in late 2026. Source: https://www.bbc.com/news/articles/c6x22n1gle1do. Added 2026-12-27.
+- **"2026 is the new 2016"**: people posted ten-year-old photos and filters early in the year. Jan 2026. Source: https://www.brut.media/in/articles/culture-lifestyle/social-media/memes-of-2026-explained-where-they-came-from-and-what-they-meant. Added 2026-12-27.
 
 ### Everyday India
 - **Vande Bharat Sleeper**: India's first sleeper Vande Bharat, Kamakhya to Howrah from 22 Jan 2026 (Howrah to Kamakhya from 23 Jan). Answer: SLEEPER. Source: https://www.business-standard.com/india-news/india-first-vande-bharat-sleeper-train-launch-kamakhya-howrah-fare-route-126012200481_1.html Added 2026-11-25. Clue the train, not the flag-off. Used 2026-12-17 (Mini).
